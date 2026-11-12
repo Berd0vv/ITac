@@ -1,19 +1,57 @@
 h1 {
-    color:red;
+    color: #e10f0f;
 }
-.header{
+
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding:10px 20px;
+    padding: 10px 20px;
+    max-width: 1920px;
+    max-height: 147px;
+    margin: 0 auto;
 }
-.header__list{
-     display: flex;
+
+.header__list {
+    display: flex;
     justify-content: space-between;
-    gap:20px;
+    gap: 50px;
     list-style: none;
 }
-.logo{
+
+.logo {
     display: flex;
     justify-content: center;
+    margin-top:100.5px;
+}
+.footer {
+    max-width: 1334px   ;
+    margin: 0 auto 50px;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+.main {
+    max-width: 1920px;
+    margin: 0 auto;         
+}
+.aboutus { 
+    margin-top: 200px;
+}
+
+.events {
+    margin-top: 100px;
+}
+.blog {
+    margin-top: 54px;
+}
+
+.contacts {
+    margin-top: 78px;
+}
+.aboutus__title,
+.events__title,
+.blog__title,
+.contacts__title {
+    text-align: center; 
+    margin-bottom: 150px;
 }
