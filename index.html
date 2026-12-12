@@ -4,20 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@400,500;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body class="body">
     <header class="header">
-        <a href="#" class="header__logo">logo</a>   
-        <nav class="header__nav nav">
-            <ul class="header__list">
-                <li class="header__link"><a href="">Мероприятия</a> </li>
-                <li class="header__link"><a href="">Блог</a> </li>
-                <li class="header__link"><a href="">О нас</a> </li>
-                <li class="header__link"><a href="">Контакты</a> </li>
-            </ul>
-            <a href="">Войти</a>
-        </nav>
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img class="header__logo-icon" src="images/logo.svg" alt="logo">  
+            </a>   
+            <nav class="header__nav nav">
+                <a class="header__nav-link" href="">Мероприятия</a> 
+                <a class="header__nav-link" href="">Блог</a> 
+                <a class="header__nav-link" href="">О нас</a> 
+                <a class="header__nav-link" href="">Контакты</a> 
+            </nav>
+            <div class="header__right-block">
+                <a class="header__user-link btn" href="#">Войти</a>
+            </div>
+        </div>
+        
     </header>
     <main class="main">
         <section class="logo">
