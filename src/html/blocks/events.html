@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page title</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@400,500;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body class="body">
+    <header class="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img class="header__logo-icon" src="images/logo.svg" alt="logo">  
+            </a>   
+            <nav class="header__nav nav">
+                <a class="header__nav-link" href="">Мероприятия</a> 
+                <a class="header__nav-link" href="">Блог</a> 
+                <a class="header__nav-link" href="">О нас</a> 
+                <a class="header__nav-link" href="">Контакты</a> 
+            </nav>
+            <div class="header__right-block">
+                <a class="header__user-link btn" href="#">Войти</a>
+            </div>
+        </div>
+        
+    </header>
+    <main class="main">
+        <div class="events">
+            <section class="listing events__listing">
+                <h2 class="listing__section-title section-title">Мероприятия</h2>
+                <div class="listing__events-list">
+                    @@loop('blocks/event-card.html', [
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/nirvana.jpg",
+                            "alt": "nirvana",
+                            "title": "Собираемся и слушаем альбом Nirvana",
+                            "descr": "Это третий альбом группы...",
+                            "time": "07.12.2022 | начало 18.00",
+                            "datetime": "2022-12-07T18:00"
+                        },
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/stuff.jpg",
+                            "alt": "stuff",
+                            "title": "Есть тема, нужно обсудить с HowStuffWorks",
+                            "descr": "Один из самых популярных подкастов в мире...",
+                            "time": "14.12.2022 | начало 18.30",
+                            "datetime": "2022-12-14T18:30"
+                        },
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/evening.svg",
+                            "alt": "evening",
+                            "title": "Вечер | The Best of Sade",
+                            "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал",
+                            "time": "07.12.2024 | начало 18.00",
+                            "datetime": "2024-12-07T18:00"
+                        },
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/malevich.svg",
+                            "alt": "malevich",
+                            "title": "Выставка Малевича в Томске",
+                            "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал",
+                            "time": "07.12.2024 | начало 18.00",
+                            "datetime": "2024-12-07T18:00"
+                        },
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/tatler.svg",
+                            "alt": "tatler",
+                            "title": "Мастер — класс по студийной съемке от Tatler",
+                            "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал",
+                            "time": "07.12.2024 | начало 18.00",
+                            "datetime": "2024-12-07T18:00"
+                        },
+                        {
+                            "class": "listing__event-card",
+                            "img": "assets/images/events/thehatters.svg",
+                            "alt": "thehatters",
+                            "title": "Повеселимся на славу на концерте The Hatters",
+                            "descr": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал",
+                            "time": "07.12.2024 | начало 18.00",
+                            "datetime": "2024-12-07T18:00"
+                        }
+                ])
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="footer">
+        <nav class="footer__nav nav">
+            <ul class="footer__list">
+                <li class="footer__item"><a href="">Календарь мероприятий</a> </li>
+                <li class="footer__item"><a href="">Провести мероприятие</a> </li>
+                <li class="footer__item"><a href="">Стать арендатором</a> </li>
+                <li class="footer__item"><a href="">Наши проекты</a> </li>
+                <li class="footer__item"><a href="">Контакты</a> </li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
